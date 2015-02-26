@@ -5,15 +5,15 @@ exiftool -stay_open -@ -
 Command file
 exiftool -stay_open -@ cmds.txt
 
-Data sent to exiftool's std in.
--TagName
--execute42
+sendCommands to exiftool stdin.  
+-TagName  
+-execute42  
 
 Commands Sent
--json\n
--TagName\n
-myfile.jpg\n
--execute42\n
+-json\n  
+-TagName\n  
+myfile.jpg\n  
+-execute42\n  
 
 Output From exiftool
 Json string
