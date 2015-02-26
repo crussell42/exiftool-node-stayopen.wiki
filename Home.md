@@ -9,7 +9,7 @@ sendCommands to exiftool stdin.
 -TagName  
 -execute42  
 
-Commands Sent
+Commands Sent  
 -json\n  
 -TagName\n  
 myfile.jpg\n  
